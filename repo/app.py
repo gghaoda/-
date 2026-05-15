@@ -60,17 +60,18 @@ def typewriter(text):
     for char in text:
         displayed += char
         placeholder.markdown(displayed)
-        time.sleep(0.05)    
+        time.sleep(0.1)    
 
 # ===== 評價 =====
 if not df.empty:
     latest_balance = df.iloc[-1]["結餘"]
 
     st.subheader("📢 本月評價")
+    typewriter("正在分析你的財務狀況...")
      # 👉 進度條動畫
     progress = st.progress(0)
     for i in range(101):
-        time.sleep(0.01)
+        time.sleep(0.07)
         progress.progress(i)
 
     if latest_balance > 3000:
